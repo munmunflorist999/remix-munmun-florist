@@ -1,8 +1,8 @@
 name: Deploy to Hostinger
 on: [push]
 jobs: 
-build:    
+ build:    
     runs-on: ubuntu-latest
     steps:
-- name: Deploy
-run: echo "Deploying"
+      - name: Deploy
+        run: echo "Deploying"
